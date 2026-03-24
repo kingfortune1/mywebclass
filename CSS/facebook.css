@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #eee;
+}
+
+.container{
+    padding: 60px;
+    margin-top: 7%;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.one h1{
+    font-size: 60px;
+    color: rgb(10, 10, 184);
+}
+.one p{
+    font-size: 25px;
+    margin-top: -6%;
+}
+
+form{
+    padding: 10px;
+    background-color: white;
+    border-radius: 15px;
+    padding-bottom: 30px;
+}
+
+form div{
+    margin-top: 10px;
+}
+
+form div input{
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid blue;
+}
+form div button{
+    width: 300;
+    padding: 10px;
+    background-color: rgb(13, 13, 167);
+    color: white;
+    border: none;
+}
+
+form div .forgot{
+    text-decoration: none;
+    color: rgb(19, 19, 153);
+}
+form .d1{
+    text-align: center;
+    margin-top: 10%;
+}
+form div .create{
+    text-decoration: none;
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+}

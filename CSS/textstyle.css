@@ -1,0 +1,25 @@
+*{   
+    background-color: green;
+}
+.first{
+    color: beige;
+    font-size: 80px;
+}
+#second{
+    color: blueviolet;
+    text-align: center;
+    text-decoration: underline;
+    font-size: xx-large;
+}
+h1{
+    font-style: italic;
+    font-size: larger;
+}
+.p1{
+    color: bisque;
+    font-weight: bolder;
+    letter-spacing: 5px;
+}
+#p2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

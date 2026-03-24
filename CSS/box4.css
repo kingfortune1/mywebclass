@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: rgb(196, 60, 105);
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+    align-items: center;
+}
+
+nav .logo{
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+    font-size: 30px;
+    color: black;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    gap: 1rem;
+}
+
+nav .logo img{
+    width: 50px;
+    height: 50px;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+nav .get{
+    text-decoration: none;
+    background-color: blueviolet;
+    color: white;
+    padding: 5px 15px;
+}

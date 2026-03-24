@@ -1,0 +1,69 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.big{
+    background-color: brown;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.big .logo{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+.big ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+.big ul li a{
+    text-decoration: none;
+    color: white;
+}
+.big button{
+    border: none;
+    padding: 5px 10px;
+    display: none;
+    cursor: pointer;
+}
+
+/*responsive design*/
+
+.responsive{
+    border: 1px solid brown;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    padding: 10px 15px;
+    height: 100%;
+    display: none;
+}
+.responsive ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-top: 60px;
+}
+.responsive ul li a{
+    text-decoration: none;
+    color: brown;
+    font-size: 15px;
+}
+.responsive button{
+    position: absolute;
+    right: 15px;
+    color: brown;
+    background-color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+@media(max-width: 876px){
+    .big ul{ display: none; }
+    .big button{ display: inline; }
+}
